@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GündemHaber - Nuray Skandalı</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Georgia', serif; background: #f4f4f4; color: #1a1a1a; }
+  .site-header { background: #c0392b; border-bottom: 3px solid #922b21; }
+  .site-header-top { display: flex; align-items: center; justify-content: space-between; padding: 10px 20px; }
+  .logo { color: white; font-size: 28px; font-weight: 900; font-family: 'Georgia', serif; letter-spacing: -1px; }
+  .logo span { color: #f9ca24; }
+  .date-bar { background: #922b21; padding: 4px 20px; font-size: 11px; color: #ffcccc; font-family: Arial, sans-serif; }
+  .nav-bar { background: #1a1a1a; padding: 6px 20px; display: flex; gap: 20px; }
+  .nav-bar a { color: #ccc; text-decoration: none; font-size: 12px; font-family: Arial, sans-serif; }
+  .breaking { background: #f9ca24; color: #1a1a1a; padding: 6px 20px; font-size: 12px; font-family: Arial, sans-serif; font-weight: bold; }
+  .breaking span { background: #c0392b; color: white; padding: 2px 8px; margin-right: 10px; font-size: 11px; }
+  .main { max-width: 860px; margin: 20px auto; padding: 0 15px; }
+  .article-header { background: white; padding: 20px; border-left: 5px solid #c0392b; margin-bottom: 15px; }
+  .category-tag { background: #c0392b; color: white; font-size: 11px; padding: 3px 10px; font-family: Arial, sans-serif; display: inline-block; margin-bottom: 10px; }
+  .article-title { font-size: 26px; font-weight: 900; line-height: 1.3; color: #1a1a1a; margin-bottom: 10px; font-family: Georgia, serif; }
+  .article-sub { font-size: 15px; color: #555; line-height: 1.5; border-top: 1px solid #eee; padding-top: 10px; font-family: Arial, sans-serif; }
+  .meta { font-size: 11px; color: #999; margin-top: 8px; font-family: Arial, sans-serif; }
+  .meta strong { color: #c0392b; }
+  .article-body { background: white; padding: 20px; margin-bottom: 15px; }
+  .article-body p { font-size: 15px; line-height: 1.8; margin-bottom: 14px; font-family: Arial, sans-serif; color: #333; }
+  .article-body p strong { color: #c0392b; }
+  .tiktok-wrap { display: flex; justify-content: center; margin: 20px 0; border: 2px solid #eee; padding: 10px; background: #fafafa; }
+  .video-caption { font-size: 12px; color: #888; text-align: center; margin-top: 5px; font-family: Arial, sans-serif; font-style: italic; }
+  .share-bar { display: flex; gap: 8px; margin: 15px 0; flex-wrap: wrap; }
+  .share-btn { padding: 7px 14px; font-size: 12px; border: none; cursor: pointer; font-family: Arial, sans-serif; font-weight: bold; border-radius: 3px; }
+  .fb { background: #3b5998; color: white; }
+  .tw { background: #1da1f2; color: white; }
+  .wp { background: #25d366; color: white; }
+  .view-count { font-size: 12px; color: #888; font-family: Arial, sans-serif; margin-left: auto; display: flex; align-items: center; }
+  .comments-section { background: white; padding: 20px; }
+  .comments-title { font-size: 16px; font-weight: bold; border-bottom: 2px solid #c0392b; padding-bottom: 8px; margin-bottom: 15px; font-family: Arial, sans-serif; }
+  .comments-title span { color: #c0392b; }
+  .comment { border-bottom: 1px solid #f0f0f0; padding: 12px 0; }
+  .comment:last-child { border-bottom: none; }
+  .comment-header { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+  .avatar { width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: bold; color: white; flex-shrink: 0; }
+  .comment-name { font-size: 13px; font-weight: bold; font-family: Arial, sans-serif; color: #1a1a1a; }
+  .comment-time { font-size: 11px; color: #aaa; font-family: Arial, sans-serif; }
+  .comment-text { font-size: 14px; font-family: Arial, sans-serif; color: #333; line-height: 1.5; padding-left: 44px; }
+  .like-row { padding-left: 44px; margin-top: 6px; font-size: 12px; color: #aaa; font-family: Arial, sans-serif; }
+  .footer-note { text-align: center; font-size: 11px; color: #bbb; margin-top: 20px; padding: 10px; font-family: Arial, sans-serif; }
+</style>
+</head>
+<body>
+
+<div class="site-header">
+  <div class="site-header-top">
+    <div class="logo">GÜNDEM<span>HABER</span></div>
+    <div style="font-size:11px;color:#ffcccc;font-family:Arial">Türkiye'nin Sesi</div>
+  </div>
+  <div class="date-bar">26 Nisan 2026 | Pazar &nbsp;|&nbsp; Son Dakika &nbsp;|&nbsp; Gündem &nbsp;|&nbsp; Magazin &nbsp;|&nbsp; Spor &nbsp;|&nbsp; Ekonomi</div>
+</div>
+
+<div class="nav-bar">
+  <a href="#">Ana Sayfa</a>
+  <a href="#">Gündem</a>
+  <a href="#">Magazin</a>
+  <a href="#">Video</a>
+  <a href="#">Sosyal Medya</a>
+  <a href="#">İletişim</a>
+</div>
+
+<div class="breaking">
+  <span>SON DAKİKA</span>
+  Sosyal medyayı sarsan skandal! Nuray'ın videosu tüm Türkiye'de gündem oldu
+</div>
+
+<div class="main">
+  <div class="article-header">
+    <div class="category-tag">SOSYAL MEDYA SKANDALI</div>
+    <div class="article-title">"Bu nasıl yapılır?!" — Nuray'ın TikTok videosu ortalığı birbirine kattı, izleyenler şoke oldu</div>
+    <div class="article-sub">Milyonlarca kullanıcının takip ettiği sosyal medya platformu TikTok'ta yayımlanan bir video, kısa sürede gündem oldu. Nuray'ın paylaştığı içerik binlerce yoruma neden olurken, pek çok vatandaş yaşananları kınama mesajları yağdırdı.</div>
+    <div class="meta">
+      <strong>GündemHaber Editörü</strong> &nbsp;|&nbsp; 26 Nisan 2026, 09:14 &nbsp;|&nbsp; 👁 84.391 görüntülenme
+    </div>
+  </div>
+
+  <div class="article-body">
+    <div class="share-bar">
+      <button class="share-btn fb">Facebook'ta Paylaş</button>
+      <button class="share-btn tw">Twitter'da Paylaş</button>
+      <button class="share-btn wp">WhatsApp'a Gönder</button>
+      <div class="view-count">🔥 Trend #3 Türkiye</div>
+    </div>
+
+    <p>Sosyal medya dünyasında bugün büyük bir şok yaşandı. TikTok kullanıcısı <strong>Nuray</strong>, platformda yayımladığı bir video ile binlerce kişinin tepkisini çekti. Söz konusu video, kısa sürede viral hale gelerek ülke genelinde tartışılmaya başlandı.</p>
+
+    <p>Konuyla ilgili yorumlar yapan sosyal medya kullanıcıları büyük tepkilerini dile getirirken, Nuray'ın bu denli gündem olması çevrimiçi platformlarda geniş yankı uyandırdı. Hukuk çevrelerinden isimler de konuyu değerlendirerek Nuray'ın eyleminin <strong>"toplumsal normlara aykırı"</strong> olduğunu belirtti.</p>
+
+    <div class="tiktok-wrap">
+      <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@nurayllz/video/7628916723667733778" data-video-id="7628916723667733778" style="max-width: 605px; min-width: 325px;">
+        <section></section>
+      </blockquote>
+    </div>
+    <div class="video-caption">Skandal olarak nitelendirilen video — izlenme sayısı her geçen dakika artıyor</div>
+
+    <p>Uzmanlar, sosyal medyanın denetlenmesi gerektiğini bir kez daha hatırlatırken, Nuray'ın bu videosuyla ilgili soruşturma başlatılıp başlatılmayacağı merak konusu oldu. Yetkililerden henüz resmi bir açıklama gelmedi.</p>
+  </div>
+
+  <div class="comments-section">
+    <div class="comments-title">Okuyucu Yorumları <span>(2.847)</span></div>
+
+    <div class="comment">
+      <div class="comment-header">
+        <div class="avatar" style="background:#2c3e50;">AK</div>
+        <div>
+          <div class="comment-name">ahmetkaya_34</div>
+          <div class="comment-time">2 saat önce</div>
+        </div>
+      </div>
+      <div class="comment-text">ya bu ne ya cidden anlayamadım nasıl yapabilir bunu utanmıyor mu hiç ya rezalet vallahi</div>
+      <div class="like-row">👍 342 &nbsp;|&nbsp; Yanıtla</div>
+    </div>
+
+    <div class="comment">
+      <div class="comment-header">
+        <div class="avatar" style="background:#8e44ad;">SY</div>
+        <div>
+          <div class="comment-name">selin_yıldız</div>
+          <div class="comment-time">1 saat 47 dk önce</div>
+        </div>
+      </div>
+      <div class="comment-text">gördüm videoyu gerçekten mi oluyor bu ya deli gibii izledim ama şok oldum cidden çok ayıp</div>
+      <div class="like-row">👍 218 &nbsp;|&nbsp; Yanıtla</div>
+    </div>
+
+    <div class="comment">
+      <div class="comment-header">
+        <div class="avatar" style="background:#16a085;">MO</div>
+        <div>
+          <div class="comment-name">mustafaoglu_61</div>
+          <div class="comment-time">1 saat 31 dk önce</div>
+        </div>
+      </div>
+      <div class="comment-text">arkadaşım bunu izleyen tek ben değilim değil mi bu nasıl bi içerik ya ne yapıyor orada yahu hesabı kapatılmalı bence</div>
+      <div class="like-row">👍 197 &nbsp;|&nbsp; Yanıtla</div>
+    </div>
+
+    <div class="comment">
+      <div class="comment-header">
+        <div class="avatar" style="background:#e67e22;">ZD</div>
+        <div>
+          <div class="comment-name">zeynepdemirr</div>
+          <div class="comment-time">1 saat 12 dk önce</div>
+        </div>
+      </div>
+      <div class="comment-text">annem yanımdaydı ikimiz de baktık birbirimize ya bu kız ne yapıyor diye 😭 gerçekten utandım izlerken</div>
+      <div class="like-row">👍 411 &nbsp;|&nbsp; Yanıtla</div>
+    </div>
+
+    <div class="comment">
+      <div class="comment-header">
+        <div class="avatar" style="background:#c0392b;">BT</div>
+        <div>
+          <div class="comment-name">burak_trabzon06</div>
+          <div class="comment-time">58 dk önce</div>
+        </div>
+      </div>
+      <div class="comment-text">tiktok moderatörleri nerede ya bu video hala duruyor nasıl kaldırmıyorlar anlamıyorum</div>
+      <div class="like-row">👍 156 &nbsp;|&nbsp; Yanıtla</div>
+    </div>
+
+    <div class="comment">
+      <div class="comment-header">
+        <div class="avatar" style="background:#27ae60;">EB</div>
+        <div>
+          <div class="comment-name">elif_bursa</div>
+          <div class="comment-time">44 dk önce</div>
+        </div>
+      </div>
+      <div class="comment-text">bu kadar normal karşılanamaz ya ciddi ne biçim video bu rezalet gerçekten rezalet başka kelime yok</div>
+      <div class="like-row">👍 289 &nbsp;|&nbsp; Yanıtla</div>
+    </div>
+
+    <div class="comment">
+      <div class="comment-header">
+        <div class="avatar" style="background:#2980b9;">KY</div>
+        <div>
+          <div class="comment-name">kaanyyilmaz</div>
+          <div class="comment-time">29 dk önce</div>
+        </div>
+      </div>
+      <div class="comment-text">izledim de tamam bi yere kadar ama bu kadarı fazla ya ne gerek vardı bunu paylaşmaya vallahi anlayamıyorum sosyal medyayı</div>
+      <div class="like-row">👍 88 &nbsp;|&nbsp; Yanıtla</div>
+    </div>
+
+    <div class="comment">
+      <div class="comment-header">
+        <div class="avatar" style="background:#7f8c8d;">HK</div>
+        <div>
+          <div class="comment-name">havvakaradeniz_</div>
+          <div class="comment-time">17 dk önce</div>
+        </div>
+      </div>
+      <div class="comment-text">ya ben de arkadaşımdan gördüm linki attı güldük ama ya aynı zamanda çok ayıp bi şey bence hesabını silmeli</div>
+      <div class="like-row">👍 63 &nbsp;|&nbsp; Yanıtla</div>
+    </div>
+
+  </div>
+  <div class="footer-note">© 2026 GündemHaber — Tüm hakları saklıdır. İzinsiz içerik kopyalanamaz.</div>
+</div>
+
+<script async src="https://www.tiktok.com/embed.js"></script>
+</body>
+</html>
